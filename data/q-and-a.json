@@ -1,4 +1,749 @@
 {
+	"yt-54TvVzuq8a8,10009,10015": {
+		"title": "Q&A: Is it true that Lizard Doggos had anatomy that was cut from the game in the Alpha?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures/lizard-doggo/biology",
+			"satisfactory-updates/released/satisfactory-alpha"
+		]
+	},
+	"yt-54TvVzuq8a8,10036,10043": {
+		"title": "Q&A: Will we ever get Halloween or other events?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/requested-features",
+			"satisfactory-updates/seasonal-events"
+		]
+	},
+	"yt-54TvVzuq8a8,1018,1051": {
+		"title": "Q&A: Where's Mikael?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/mikael"
+		]
+	},
+	"yt-54TvVzuq8a8,1187,1239": {
+		"title": "Q&A: Is Jason doing a full playthrough?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,1238,1267": {
+		"title": "Q&A: When do we get FICSMAS?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/seasonal-events/fics-mas"
+		]
+	},
+	"yt-54TvVzuq8a8,1313,1322": {
+		"title": "Q&A: Will Jason be the first CM to finish the game?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jace",
+			"coffee-stainers/jason",
+			"coffee-stainers/mikael",
+			"coffee-stainers/snutt"
+		]
+	},
+	"yt-54TvVzuq8a8,1321,1335": {
+		"title": "Q&A: Will the Let's Play stream be starting today?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,1525,1541": {
+		"title": "Q&A: Are you fixing the Blueprint bugs? (Part 1)",
+		"date": "2026-11-24",
+		"topics": [
+			"features/blueprints"
+		]
+	},
+	"yt-54TvVzuq8a8,1981,2004": {
+		"title": "Q&A: Are you fixing the Blueprint bugs? (Part 2)",
+		"date": "2026-11-24",
+		"topics": [
+			"features/blueprints"
+		]
+	},
+	"yt-54TvVzuq8a8,2187,2196": {
+		"title": "Q&A: When play?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,2195,2508": {
+		"title": "Trolling: Do we even wanna play Satisfactory?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"trolling"
+		]
+	},
+	"yt-54TvVzuq8a8,2507,2515": {
+		"title": "Q&A: Is Lightyear Frontier a good game?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/frame-break/lightyear-frontier"
+		]
+	},
+	"yt-54TvVzuq8a8,2885,2902": {
+		"title": "Q&A: When is the DLC releasing?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,3064,3077": {
+		"title": "Q&A: Why does the Pioneer have a blue face?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/pioneer",
+			"features/tiers/tier-0"
+		]
+	},
+	"yt-54TvVzuq8a8,3288,3330": {
+		"title": "Q&A: When is Update 1.3?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/speculative/satisfactory-1-3"
+		]
+	},
+	"yt-54TvVzuq8a8,3339,3346": {
+		"title": "Q&A: Is there a video on Friday?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/teasers-and-trailers"
+		]
+	},
+	"yt-54TvVzuq8a8,3528,3613": {
+		"title": "Q&A: Is Retaliate broken?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures",
+			"features/game-modes"
+		]
+	},
+	"yt-54TvVzuq8a8,3665,3739": {
+		"title": "Q&A: Does Jason like any Christmas movies?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,3759,3778": {
+		"title": "Q&A: Do a Community Let's Play?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"community"
+		]
+	},
+	"yt-54TvVzuq8a8,3833,3852": {
+		"title": "Q&A: Has Guru been enjoying GTA 6?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/guru",
+			"off-topic"
+		]
+	},
+	"yt-54TvVzuq8a8,3991,4086": {
+		"title": "Q&A: Is it still fun to play the game you work on every day?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,4094,4276": {
+		"title": "Q&A: Making videos takes longer than 20 minutes?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,4320,4334": {
+		"title": "Q&A: Is it dark in Sweden yet?",
+		"date": "2026-11-24",
+		"topics": [
+			"off-topic/sweden"
+		]
+	},
+	"yt-54TvVzuq8a8,4391,4401": {
+		"title": "Q&A: Has Jason learned how to pronounce Skövde yet?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"off-topic/sweden/skovde"
+		]
+	},
+	"yt-54TvVzuq8a8,4419,4427": {
+		"title": "Q&A: Is there anything new with FICSMAS this year? (Part 1)",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/seasonal-events/fics-mas"
+		]
+	},
+	"yt-54TvVzuq8a8,4562,4571": {
+		"title": "Q&A: Apple gamers?",
+		"date": "2026-11-24",
+		"topics": [
+			"technology/mac"
+		]
+	},
+	"yt-54TvVzuq8a8,4570,4706": {
+		"title": "Q&A: Charms on the Build Gun seem bugged?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/equipment",
+			"features/possible-features/character-customisation"
+		]
+	},
+	"yt-54TvVzuq8a8,4705,4734": {
+		"title": "Q&A: Appliances are gone?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"features/buildings/the-hub"
+		]
+	},
+	"yt-54TvVzuq8a8,4745,4770": {
+		"title": "Q&A: Does the Lizard Catto have a name yet? (Part 1)",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures/lizard-catto"
+		]
+	},
+	"yt-54TvVzuq8a8,4777,4843": {
+		"title": "Q&A: Does Jason miss anything from the USA?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,4842,4858": {
+		"title": "Q&A: Does the Lizard Catto have a name yet? (Part 2)",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures/lizard-catto"
+		]
+	},
+	"yt-54TvVzuq8a8,4857,4895": {
+		"title": "Q&A: What is better in Sweden than the US?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,4894,5150": {
+		"title": "Q&A: Does the Lizard Catto have a name yet? (Part 3)",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures/lizard-catto"
+		]
+	},
+	"yt-54TvVzuq8a8,5332,5360": {
+		"title": "Q&A: What about the light pollution?",
+		"date": "2026-11-24",
+		"topics": [
+			"off-topic/sweden"
+		]
+	},
+	"yt-54TvVzuq8a8,5359,5395": {
+		"title": "Q&A: Is there a release date for the Core Values DLC?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,5394,5410": {
+		"title": "Q&A: Has Jason unlocked Beams yet?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"features/buildables/beams"
+		]
+	},
+	"yt-54TvVzuq8a8,5422,5448": {
+		"title": "Q&A: When is the next video?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"satisfactory-updates/teasers-and-trailers"
+		]
+	},
+	"yt-54TvVzuq8a8,5451,5460": {
+		"title": "Q&A: How is Mikael doing?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/mikael"
+		]
+	},
+	"yt-54TvVzuq8a8,5460,5499": {
+		"title": "Q&A: Can I die this time around?",
+		"date": "2026-11-24",
+		"topics": [
+			"community",
+			"satisfactory-updates/teasers-and-trailers"
+		]
+	},
+	"yt-54TvVzuq8a8,5529,5570": {
+		"title": "Q&A: Do you think in maybe like 5 years Satisfactory would maybe have an RNG map mode?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/unplanned-features/procedural-generation"
+		]
+	},
+	"yt-54TvVzuq8a8,5569,5577": {
+		"title": "Q&A: Satisfactory will still be around that long?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates"
+		]
+	},
+	"yt-54TvVzuq8a8,5623,5670": {
+		"title": "Q&A: When you say the Map is designed by hand, does that imply the next map will not be?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment",
+			"environment/world-map",
+			"features/unplanned-features/procedural-generation"
+		]
+	},
+	"yt-54TvVzuq8a8,5728,5761": {
+		"title": "Q&A: Will you make a video about the Map?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"environment/world-map",
+			"satisfactory-updates/teasers-and-trailers"
+		]
+	},
+	"yt-54TvVzuq8a8,5760,5804": {
+		"title": "Q&A: What's Jason's favourite coffee?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"off-topic/food-and-drink/coffee"
+		]
+	},
+	"yt-54TvVzuq8a8,5803,5821": {
+		"title": "Q&A: So Jason only plays Satisfactory when they're being paid to do so?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/coffee-stain-studios",
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,5826,5873": {
+		"title": "Q&A: After Core Values, what about an Underwater expansion?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/biomes/unplanned-biomes/underwater",
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,5872,5883": {
+		"title": "Q&A: Can we get tea added to the game?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/equipment",
+			"features/requested-features"
+		]
+	},
+	"yt-54TvVzuq8a8,5882,5901": {
+		"title": "Q&A: Is the Core Values Map finished or is it still under development?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/world-map",
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,5937,5943": {
+		"title": "Q&A: Has the entrance location been confirmed yet?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/biomes",
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,5943,5951": {
+		"title": "Q&A: Will there be beta testing for the DLC?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,5950,5983": {
+		"title": "Q&A: Will we ever get a wood material in the Customizer?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/equipment/customizer"
+		]
+	},
+	"yt-54TvVzuq8a8,5982,5993": {
+		"title": "Q&A: How long are you planning on working on Satisfactory?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/coffee-stain-studios",
+			"satisfactory-updates"
+		]
+	},
+	"yt-54TvVzuq8a8,6007,6037": {
+		"title": "Q&A: How real is \"we're running out of money, let's make a DLC\" ?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/coffee-stain-studios",
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,6090,6127": {
+		"title": "Q&A: Could you do a video on how you figure out Recipe balancing?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/crafting/recipes"
+		]
+	},
+	"yt-54TvVzuq8a8,6158,6170": {
+		"title": "Q&A: Can you give me free DLC core expansion?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,6184,6193": {
+		"title": "Q&A: When office tour?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/coffee-stain-studios"
+		]
+	},
+	"yt-54TvVzuq8a8,6192,6203": {
+		"title": "Q&A: What Game Mode settings is Jason using?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"features/game-modes"
+		]
+	},
+	"yt-54TvVzuq8a8,6353,6377": {
+		"title": "Q&A: Ever seen auroras in Sweden?",
+		"date": "2026-11-24",
+		"topics": [
+			"off-topic/sweden"
+		]
+	},
+	"yt-54TvVzuq8a8,6379,6387": {
+		"title": "Q&A: Do you have a price in mind for the DLC yet?",
+		"date": "2026-11-24",
+		"topics": [
+			"retail",
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,6386,6397": {
+		"title": "Q&A: Did you guys draw inspiration from GLaDOS for ADA?",
+		"date": "2026-11-24",
+		"topics": [
+			"off-topic/portal",
+			"story-and-lore/characters/ada"
+		]
+	},
+	"yt-54TvVzuq8a8,6436,6464": {
+		"title": "Q&A: Do you think Jason's going to be worried about BLAndrew575 going big for FICSMAS?",
+		"date": "2026-11-24",
+		"topics": [
+			"community",
+			"satisfactory-updates/seasonal-events/fics-mas"
+		]
+	},
+	"yt-54TvVzuq8a8,6481,6589": {
+		"title": "Q&A: Will anyone be eligible for beta testing?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,6588,6624": {
+		"title": "Q&A: How will Multiplayer be affected by those who get Core Values and those who don't?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/multiplayer",
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,6643,6647": {
+		"title": "Q&A: What would the beta period be like?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,6673,6751": {
+		"title": "Q&A: Are we able to see Jason unlock Core Values in the playthrough?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason",
+			"satisfactory-updates/pending/dlc/core-values",
+			"trolling"
+		]
+	},
+	"yt-54TvVzuq8a8,6780,6789": {
+		"title": "Q&A: What's for dinner?",
+		"date": "2026-11-24",
+		"topics": [
+			"off-topic/food-and-drink"
+		]
+	},
+	"yt-54TvVzuq8a8,6803,6891": {
+		"title": "Q&A: Is this going to be a full playthrough?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,6903,6908": {
+		"title": "Q&A: How is the weather, is it warm or cold?",
+		"date": "2026-11-24",
+		"topics": [
+			"off-topic/sweden"
+		]
+	},
+	"yt-54TvVzuq8a8,7181,7206": {
+		"title": "Q&A: Is Satisfactory the biggest game you've worked on in terms of playerbase?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/coffee-stain-studios",
+			"coffee-stainers/jason",
+			"community"
+		]
+	},
+	"yt-54TvVzuq8a8,7240,7248": {
+		"title": "Q&A: Are we going to get another patch this year?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/released/satisfactory-1-2"
+		]
+	},
+	"yt-54TvVzuq8a8,7274,7288": {
+		"title": "Q&A: Except for the FICSMAS patch, right?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates",
+			"satisfactory-updates/seasonal-events/fics-mas"
+		]
+	},
+	"yt-54TvVzuq8a8,7306,7315": {
+		"title": "Q&A: What do you think about vibe coding?",
+		"date": "2026-11-24",
+		"topics": [
+			"technology"
+		]
+	},
+	"yt-54TvVzuq8a8,7341,7383": {
+		"title": "Q&A: Have any project managers played Satisfactory using PM planning tools?",
+		"date": "2026-11-24",
+		"topics": [
+			"community"
+		]
+	},
+	"yt-54TvVzuq8a8,7426,7463": {
+		"title": "Q&A: Any way to make some different lighting? The lighting seems to be very directional.",
+		"date": "2026-11-24",
+		"topics": [
+			"features/buildables/lights",
+			"features/requested-features",
+			"satisfactory-updates/pending/dlc/core-values"
+		]
+	},
+	"yt-54TvVzuq8a8,7710,7748": {
+		"title": "Q&A: Is the game going to go on sale for Black Friday?",
+		"date": "2026-11-24",
+		"topics": [
+			"retail"
+		]
+	},
+	"yt-54TvVzuq8a8,7827,7840": {
+		"title": "Q&A: I thought you couldn't announce sales ahead of time?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/coffee-stain-publishing",
+			"retail"
+		]
+	},
+	"yt-54TvVzuq8a8,8328,8412": {
+		"title": "Q&A: Are there always any Train news?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/transportation/trains"
+		]
+	},
+	"yt-54TvVzuq8a8,8444,8518": {
+		"title": "Q&A: Will the bug forums support attachments?",
+		"date": "2026-11-24",
+		"topics": [
+			"qa-site"
+		]
+	},
+	"yt-54TvVzuq8a8,8692,8723": {
+		"title": "Q&A: Can you just steal the road builder from Lightyear Frontier?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stain-group-ab/frame-break/lightyear-frontier"
+		]
+	},
+	"yt-54TvVzuq8a8,8760,8771": {
+		"title": "Q&A: Are you guys aware of the creature behavior being broken?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures",
+			"features/game-modes"
+		]
+	},
+	"yt-54TvVzuq8a8,8901,8938": {
+		"title": "Q&A: Will there be an update to regional pricing?",
+		"date": "2026-11-24",
+		"topics": [
+			"retail"
+		]
+	},
+	"yt-54TvVzuq8a8,8952,9168": {
+		"title": "Q&A: Would the game receive PSVR2 support for PS5, or overall VR support? (Part 1)",
+		"date": "2026-11-24",
+		"topics": [
+			"features/unplanned-features/vr"
+		]
+	},
+	"yt-54TvVzuq8a8,9209,9274": {
+		"title": "Q&A: Is there any chance of sleeping in bed to skip the night?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment",
+			"features/buildings/the-hub",
+			"features/requested-features"
+		]
+	},
+	"yt-54TvVzuq8a8,9273,9284": {
+		"title": "Q&A: If FICSIT doesn't allow sleep, why are there bunks in the hub?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment",
+			"features/buildings/the-hub",
+			"features/requested-features",
+			"story-and-lore"
+		]
+	},
+	"yt-54TvVzuq8a8,9346,9355": {
+		"title": "Q&A: Would the game receive PSVR2 support for PS5, or overall VR support? (Part 2)",
+		"date": "2026-11-24",
+		"topics": [
+			"features/unplanned-features/vr"
+		]
+	},
+	"yt-54TvVzuq8a8,9359,9412": {
+		"title": "Q&A: Do you plan to fix some missing assets from 1.0?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/released/satisfactory-1-0",
+			"satisfactory-updates/released/satisfactory-1-1",
+			"satisfactory-updates/released/satisfactory-1-2"
+		]
+	},
+	"yt-54TvVzuq8a8,9419,9423": {
+		"title": "Q&A: Does the Lizard Doggo have a Butthole or Cloaca?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures/lizard-doggo/biology"
+		]
+	},
+	"yt-54TvVzuq8a8,9437,9477": {
+		"title": "Q&A: Colour blind mode?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/accessibility",
+			"features/requested-features"
+		]
+	},
+	"yt-54TvVzuq8a8,9476,9602": {
+		"title": "Q&A: Could you add picking up the Lizard Doggo and giving it commands like sit and follow?",
+		"date": "2026-11-24",
+		"topics": [
+			"environment/creatures/lizard-doggo",
+			"features/requested-features"
+		]
+	},
+	"yt-54TvVzuq8a8,9611,9676": {
+		"title": "Q&A: How much gen AI (if any) will be used in the production of Core Values?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/pending/dlc/core-values",
+			"technology"
+		]
+	},
+	"yt-54TvVzuq8a8,9694,9761": {
+		"title": "Q&A: Will the Conveyor Lift bugs get resolved with the DLC release or before that?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/buildables/conveyor-belts",
+			"satisfactory-updates/pending/dlc/core-values",
+			"satisfactory-updates/released/satisfactory-1-2"
+		]
+	},
+	"yt-54TvVzuq8a8,9774,9821": {
+		"title": "Q&A: Any chance we can get decorative elements like server racks and equipment?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/possible-features/decor",
+			"features/requested-features"
+		]
+	},
+	"yt-54TvVzuq8a8,9820,9847": {
+		"title": "Q&A: Can we get a first-person POV for Cars and Trains?",
+		"date": "2026-11-24",
+		"topics": [
+			"features/requested-features",
+			"features/transportation/trains",
+			"features/transportation/vehicles"
+		]
+	},
+	"yt-54TvVzuq8a8,9877,9904": {
+		"title": "Q&A: Any plans for more Merch like shirts or drinkware?",
+		"date": "2026-11-24",
+		"topics": [
+			"merch"
+		]
+	},
+	"yt-54TvVzuq8a8,9931,9941": {
+		"title": "Q&A: How's it going?",
+		"date": "2026-11-24",
+		"topics": [
+			"coffee-stainers/jason"
+		]
+	},
+	"yt-54TvVzuq8a8,9949,9986": {
+		"title": "Q&A: Is there a way to send advanced notice to the major Mod makers that an Update is pending?",
+		"date": "2026-11-24",
+		"topics": [
+			"community",
+			"mods",
+			"satisfactory-updates"
+		]
+	},
+	"yt-54TvVzuq8a8,9986,9994": {
+		"title": "Q&A: When does FICSMAS start?",
+		"date": "2026-11-24",
+		"topics": [
+			"satisfactory-updates/seasonal-events/fics-mas"
+		]
+	},
+	"yt-54TvVzuq8a8,9993,9999": {
+		"title": "Q&A: Got any spaghetti?",
+		"date": "2026-11-24",
+		"topics": [
+			"off-topic/food-and-drink"
+		]
+	},
 	"yt-RlT5uUssxN0,1148,1171": {
 		"title": "Q&A: What microphone does Jason use?",
 		"date": "2026-11-09",
