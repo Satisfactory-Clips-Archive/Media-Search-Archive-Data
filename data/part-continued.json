@@ -1,5 +1,1935 @@
 [
 	{
+		"id": "yt-9bfIy0kOQk0,8217,8229",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8217,8229~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,8270,8311",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8270,8311~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8270,8311",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8270,8311~0",
+		"previous": "yt-9bfIy0kOQk0,8217,8229",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8217,8229~0",
+		"next": "yt-9bfIy0kOQk0,8331,8350",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8331,8350~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8331,8350",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8331,8350~0",
+		"previous": "yt-9bfIy0kOQk0,8270,8311",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8270,8311~0",
+		"next": "yt-9bfIy0kOQk0,8448,8475",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8448,8475~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8448,8475",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8448,8475~0",
+		"previous": "yt-9bfIy0kOQk0,8331,8350",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8331,8350~0",
+		"next": "yt-9bfIy0kOQk0,8526,8554",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8526,8554~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8526,8554",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8526,8554~0",
+		"previous": "yt-9bfIy0kOQk0,8448,8475",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8448,8475~0",
+		"next": "yt-9bfIy0kOQk0,8566,8592",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8566,8592~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8566,8592",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8566,8592~0",
+		"previous": "yt-9bfIy0kOQk0,8526,8554",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8526,8554~0",
+		"next": "yt-9bfIy0kOQk0,8623,8642",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8623,8642~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 6)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8623,8642",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8623,8642~0",
+		"previous": "yt-9bfIy0kOQk0,8566,8592",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8566,8592~0",
+		"next": "yt-9bfIy0kOQk0,8648,8708",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8648,8708~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 7)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8648,8708",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8648,8708~0",
+		"previous": "yt-9bfIy0kOQk0,8623,8642",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8623,8642~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Biomass (Part 8)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4038,4049",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4038,4049~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,4063,4069",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4063,4069~1",
+		"date": "2026-12-08",
+		"title": "Community FYI: Aaaah, a lekker frikandelbroodje beats like everything (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4063,4069",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4063,4069~1",
+		"previous": "yt-9bfIy0kOQk0,4038,4049",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4038,4049~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: Aaaah, a lekker frikandelbroodje beats like everything (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8022,8069",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8022,8069~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,8111,8130",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8111,8130~0",
+		"date": "2026-12-08",
+		"title": "Community FYI: Default Build Mode (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8111,8130",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8111,8130~0",
+		"previous": "yt-9bfIy0kOQk0,8022,8069",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8022,8069~0",
+		"next": "yt-9bfIy0kOQk0,8164,8180",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8164,8180~0",
+		"date": "2026-12-08",
+		"title": "Community FYI: Default Build Mode (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8164,8180",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8164,8180~0",
+		"previous": "yt-9bfIy0kOQk0,8111,8130",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8111,8130~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: Default Build Mode (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3794,3803",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3794,3803~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,3843,3863",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3843,3863~0",
+		"date": "2026-12-08",
+		"title": "Community FYI: I'm slow cooking beans today (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3843,3863",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3843,3863~0",
+		"previous": "yt-9bfIy0kOQk0,3794,3803",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3794,3803~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: I'm slow cooking beans today (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6070,6083",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6070,6083~2",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,6114,6123",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6114,6123~2",
+		"date": "2026-12-08",
+		"title": "Community FYI: I live in the land of Montreal style bagels 🥲 (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6114,6123",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6114,6123~2",
+		"previous": "yt-9bfIy0kOQk0,6070,6083",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6070,6083~2",
+		"next": "yt-9bfIy0kOQk0,6226,6236",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6226,6236~2",
+		"date": "2026-12-08",
+		"title": "Community FYI: I live in the land of Montreal style bagels 🥲 (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6226,6236",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6226,6236~2",
+		"previous": "yt-9bfIy0kOQk0,6114,6123",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6114,6123~2",
+		"next": "yt-9bfIy0kOQk0,6282,6312",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6282,6312~1",
+		"date": "2026-12-08",
+		"title": "Community FYI: I live in the land of Montreal style bagels 🥲 (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6282,6312",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6282,6312~1",
+		"previous": "yt-9bfIy0kOQk0,6226,6236",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6226,6236~2",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: I live in the land of Montreal style bagels 🥲 (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5216,5228",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5216,5228~1",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,5267,5287",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5267,5287~0",
+		"date": "2026-12-08",
+		"title": "Community FYI: LOTR is my Christmas movie marathon (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5267,5287",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5267,5287~0",
+		"previous": "yt-9bfIy0kOQk0,5216,5228",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5216,5228~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: LOTR is my Christmas movie marathon (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6226,6236",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6226,6236~3",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,6282,6318",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6282,6318~0",
+		"date": "2026-12-08",
+		"title": "Community FYI: Montreal makes great Bagels and Awesome Poutine (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6282,6318",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6282,6318~0",
+		"previous": "yt-9bfIy0kOQk0,6226,6236",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6226,6236~3",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: Montreal makes great Bagels and Awesome Poutine (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5917,5974",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5917,5974~1",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,5997,6015",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5997,6015~1",
+		"date": "2026-12-08",
+		"title": "Community FYI: My wife just delivered bagels with cream cheese to my dungeon (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5997,6015",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5997,6015~1",
+		"previous": "yt-9bfIy0kOQk0,5917,5974",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5917,5974~1",
+		"next": "yt-9bfIy0kOQk0,6070,6083",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6070,6083~1",
+		"date": "2026-12-08",
+		"title": "Community FYI: My wife just delivered bagels with cream cheese to my dungeon (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6070,6083",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6070,6083~1",
+		"previous": "yt-9bfIy0kOQk0,5997,6015",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5997,6015~1",
+		"next": "yt-9bfIy0kOQk0,6114,6123",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6114,6123~1",
+		"date": "2026-12-08",
+		"title": "Community FYI: My wife just delivered bagels with cream cheese to my dungeon (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6114,6123",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6114,6123~1",
+		"previous": "yt-9bfIy0kOQk0,6070,6083",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6070,6083~1",
+		"next": "yt-9bfIy0kOQk0,6226,6236",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6226,6236~1",
+		"date": "2026-12-08",
+		"title": "Community FYI: My wife just delivered bagels with cream cheese to my dungeon (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6226,6236",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6226,6236~1",
+		"previous": "yt-9bfIy0kOQk0,6114,6123",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6114,6123~1",
+		"next": "yt-9bfIy0kOQk0,6282,6312",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6282,6312~0",
+		"date": "2026-12-08",
+		"title": "Community FYI: My wife just delivered bagels with cream cheese to my dungeon (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6282,6312",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6282,6312~0",
+		"previous": "yt-9bfIy0kOQk0,6226,6236",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6226,6236~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: Poutine is the best drunk food."
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2011,2018",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2011,2018~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,2067,2073",
+		"next_disambiguated": "yt-9bfIy0kOQk0,2067,2073~0",
+		"date": "2026-12-08",
+		"title": "Community FYI: You don't know how many hours I lived in your worlds in VR (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2067,2073",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2067,2073~0",
+		"previous": "yt-9bfIy0kOQk0,2011,2018",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,2011,2018~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Community FYI: You don't know how many hours I lived in your worlds in VR (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1640,1750",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1640,1750~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,1810,1857",
+		"next_disambiguated": "yt-9bfIy0kOQk0,1810,1857~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1810,1857",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1810,1857~0",
+		"previous": "yt-9bfIy0kOQk0,1640,1750",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1640,1750~0",
+		"next": "yt-9bfIy0kOQk0,1895,1901",
+		"next_disambiguated": "yt-9bfIy0kOQk0,1895,1901~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1895,1901",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1895,1901~0",
+		"previous": "yt-9bfIy0kOQk0,1810,1857",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1810,1857~0",
+		"next": "yt-9bfIy0kOQk0,2100,2133",
+		"next_disambiguated": "yt-9bfIy0kOQk0,2100,2133~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2100,2133",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2100,2133~0",
+		"previous": "yt-9bfIy0kOQk0,1895,1901",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1895,1901~0",
+		"next": "yt-9bfIy0kOQk0,3754,3767",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3754,3767~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3754,3767",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3754,3767~0",
+		"previous": "yt-9bfIy0kOQk0,2100,2133",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,2100,2133~0",
+		"next": "yt-9bfIy0kOQk0,6437,6454",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6437,6454~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6437,6454",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6437,6454~0",
+		"previous": "yt-9bfIy0kOQk0,3754,3767",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3754,3767~0",
+		"next": "yt-9bfIy0kOQk0,8352,8376",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8352,8376~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 6)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8352,8376",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8352,8376~0",
+		"previous": "yt-9bfIy0kOQk0,6437,6454",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6437,6454~0",
+		"next": "yt-9bfIy0kOQk0,9723,9798",
+		"next_disambiguated": "yt-9bfIy0kOQk0,9723,9798~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 7)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9723,9798",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9723,9798~0",
+		"previous": "yt-9bfIy0kOQk0,8352,8376",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8352,8376~0",
+		"next": "yt-9bfIy0kOQk0,10259,10277",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10259,10277~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 8)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10259,10277",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10259,10277~0",
+		"previous": "yt-9bfIy0kOQk0,9723,9798",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9723,9798~0",
+		"next": "yt-9bfIy0kOQk0,10572,10600",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10572,10600~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 9)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10572,10600",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10572,10600~0",
+		"previous": "yt-9bfIy0kOQk0,10259,10277",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10259,10277~0",
+		"next": "yt-9bfIy0kOQk0,10781,10796",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10781,10796~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 10)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10781,10796",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10781,10796~0",
+		"previous": "yt-9bfIy0kOQk0,10572,10600",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10572,10600~0",
+		"next": "yt-9bfIy0kOQk0,10868,10877",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10868,10877~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 11)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10868,10877",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10868,10877~0",
+		"previous": "yt-9bfIy0kOQk0,10781,10796",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10781,10796~0",
+		"next": "yt-9bfIy0kOQk0,10911,10973",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10911,10973~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 12)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10911,10973",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10911,10973~0",
+		"previous": "yt-9bfIy0kOQk0,10868,10877",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10868,10877~0",
+		"next": "yt-9bfIy0kOQk0,11011,11035",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11011,11035~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 13)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11011,11035",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11011,11035~0",
+		"previous": "yt-9bfIy0kOQk0,10911,10973",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10911,10973~0",
+		"next": "yt-9bfIy0kOQk0,11042,11055",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11042,11055~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 14)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11042,11055",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11042,11055~0",
+		"previous": "yt-9bfIy0kOQk0,11011,11035",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11011,11035~0",
+		"next": "yt-9bfIy0kOQk0,11067,11079",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11067,11079~0",
+		"date": "2026-12-08",
+		"title": "Core Values (Part 15)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11067,11079",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11067,11079~0",
+		"previous": "yt-9bfIy0kOQk0,11042,11055",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11042,11055~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Core Values (Part 16)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3664,3695",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3664,3695~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,3819,3844",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3819,3844~1",
+		"date": "2026-12-08",
+		"title": "Diagonal / Triangular Foundation Pieces (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3819,3844",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3819,3844~1",
+		"previous": "yt-9bfIy0kOQk0,3664,3695",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3664,3695~0",
+		"next": "yt-9bfIy0kOQk0,3913,3927",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3913,3927~1",
+		"date": "2026-12-08",
+		"title": "Diagonal / Triangular Foundation Pieces (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3913,3927",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3913,3927~1",
+		"previous": "yt-9bfIy0kOQk0,3819,3844",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3819,3844~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Diagonal / Triangular Foundation Pieces (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8270,8311",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8270,8311~1",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,8457,8475",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8457,8475~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Farming (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8457,8475",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8457,8475~0",
+		"previous": "yt-9bfIy0kOQk0,8270,8311",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8270,8311~1",
+		"next": "yt-9bfIy0kOQk0,8526,8554",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8526,8554~1",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Farming (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8526,8554",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8526,8554~1",
+		"previous": "yt-9bfIy0kOQk0,8457,8475",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8457,8475~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Farming (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3114,7675",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3114,7675~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,7923,9492",
+		"next_disambiguated": "yt-9bfIy0kOQk0,7923,9492~0",
+		"date": "2026-12-08",
+		"title": "Jason Let's Play Episode 0002 (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,7923,9492",
+		"id_disambiguated": "yt-9bfIy0kOQk0,7923,9492~0",
+		"previous": "yt-9bfIy0kOQk0,3114,7675",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3114,7675~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Let's Play Episode 0002 (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6479,6500",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6479,6500~1",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,6530,6556",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6530,6556~1",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Lizard Catto, building inspector (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6530,6556",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6530,6556~1",
+		"previous": "yt-9bfIy0kOQk0,6479,6500",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6479,6500~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Lizard Catto, building inspector (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11469,11557",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11469,11557~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11572,11608",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11572,11608~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Lizard Doggo armor (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11572,11608",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11572,11608~0",
+		"previous": "yt-9bfIy0kOQk0,11469,11557",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11469,11557~0",
+		"next": "yt-9bfIy0kOQk0,11616,11690",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11616,11690~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Lizard Doggo armor (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11616,11690",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11616,11690~0",
+		"previous": "yt-9bfIy0kOQk0,11572,11608",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11572,11608~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Lizard Doggo armor (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2132,2174",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2132,2174~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,2190,2207",
+		"next_disambiguated": "yt-9bfIy0kOQk0,2190,2207~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Pepparkakor (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2190,2207",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2190,2207~0",
+		"previous": "yt-9bfIy0kOQk0,2132,2174",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,2132,2174~0",
+		"next": "yt-9bfIy0kOQk0,2248,2261",
+		"next_disambiguated": "yt-9bfIy0kOQk0,2248,2261~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Pepparkakor (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2248,2261",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2248,2261~0",
+		"previous": "yt-9bfIy0kOQk0,2190,2207",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,2190,2207~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Pepparkakor (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9877,9892",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9877,9892~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,9917,9932",
+		"next_disambiguated": "yt-9bfIy0kOQk0,9917,9932~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Are we going to get teasers in-game once it's ready to show? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9917,9932",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9917,9932~0",
+		"previous": "yt-9bfIy0kOQk0,9877,9892",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9877,9892~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Are we going to get teasers in-game once it's ready to show? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4110,4120",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4110,4120~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,4265,4278",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4265,4278~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Are we speedrunning? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4265,4278",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4265,4278~0",
+		"previous": "yt-9bfIy0kOQk0,4110,4120",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4110,4120~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Are we speedrunning? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11616,11627",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11616,11627~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11651,11690",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11651,11690~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can I pay 99 cents to have the Cyber Wagon to get a wade mode? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11651,11690",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11651,11690~0",
+		"previous": "yt-9bfIy0kOQk0,11616,11627",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11616,11627~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Can I pay 99 cents to have the Cyber Wagon to get a wade mode? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3483,3494",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3483,3494~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,3532,3555",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3532,3555~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3532,3555",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3532,3555~0",
+		"previous": "yt-9bfIy0kOQk0,3483,3494",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3483,3494~0",
+		"next": "yt-9bfIy0kOQk0,3733,3741",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3733,3741~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3733,3741",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3733,3741~0",
+		"previous": "yt-9bfIy0kOQk0,3532,3555",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3532,3555~0",
+		"next": "yt-9bfIy0kOQk0,3766,3803",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3766,3803~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3766,3803",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3766,3803~0",
+		"previous": "yt-9bfIy0kOQk0,3733,3741",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3733,3741~0",
+		"next": "yt-9bfIy0kOQk0,3843,3914",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3843,3914~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3843,3914",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3843,3914~0",
+		"previous": "yt-9bfIy0kOQk0,3766,3803",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3766,3803~0",
+		"next": "yt-9bfIy0kOQk0,3926,3953",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3926,3953~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3926,3953",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3926,3953~0",
+		"previous": "yt-9bfIy0kOQk0,3843,3914",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3843,3914~0",
+		"next": "yt-9bfIy0kOQk0,4018,4049",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4018,4049~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 6)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4018,4049",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4018,4049~0",
+		"previous": "yt-9bfIy0kOQk0,3926,3953",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3926,3953~0",
+		"next": "yt-9bfIy0kOQk0,4063,4069",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4063,4069~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 7)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4063,4069",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4063,4069~0",
+		"previous": "yt-9bfIy0kOQk0,4018,4049",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4018,4049~0",
+		"next": "yt-9bfIy0kOQk0,5917,5974",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5917,5974~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 8)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5917,5974",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5917,5974~0",
+		"previous": "yt-9bfIy0kOQk0,4063,4069",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4063,4069~0",
+		"next": "yt-9bfIy0kOQk0,5997,6015",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5997,6015~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 9)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5997,6015",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5997,6015~0",
+		"previous": "yt-9bfIy0kOQk0,5917,5974",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5917,5974~0",
+		"next": "yt-9bfIy0kOQk0,6070,6083",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6070,6083~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 10)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6070,6083",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6070,6083~0",
+		"previous": "yt-9bfIy0kOQk0,5997,6015",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5997,6015~0",
+		"next": "yt-9bfIy0kOQk0,6114,6123",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6114,6123~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 11)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6114,6123",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6114,6123~0",
+		"previous": "yt-9bfIy0kOQk0,6070,6083",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6070,6083~0",
+		"next": "yt-9bfIy0kOQk0,6226,6236",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6226,6236~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 12)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6226,6236",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6226,6236~0",
+		"previous": "yt-9bfIy0kOQk0,6114,6123",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6114,6123~0",
+		"next": "yt-9bfIy0kOQk0,6282,6368",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6282,6368~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 13)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6282,6368",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6282,6368~0",
+		"previous": "yt-9bfIy0kOQk0,6226,6236",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6226,6236~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Can we get the Beans big green stink lines? (Part 14)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10993,11010",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10993,11010~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11054,11062",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11054,11062~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Caravans so you can make Trucks follow you? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11054,11062",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11054,11062~0",
+		"previous": "yt-9bfIy0kOQk0,10993,11010",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10993,11010~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Caravans so you can make Trucks follow you? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8575,8592",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8575,8592~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,8623,8642",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8623,8642~1",
+		"date": "2026-12-08",
+		"title": "Q&A: Do you speak for the trees, Jason? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8623,8642",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8623,8642~1",
+		"previous": "yt-9bfIy0kOQk0,8575,8592",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8575,8592~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Do you speak for the trees, Jason? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10934,10945",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10934,10945~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,10954,10973",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10954,10973~0",
+		"date": "2026-12-08",
+		"title": "Q&A: During Medeltidsveckan? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10954,10973",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10954,10973~0",
+		"previous": "yt-9bfIy0kOQk0,10934,10945",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10934,10945~0",
+		"next": "yt-9bfIy0kOQk0,11011,11035",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11011,11035~2",
+		"date": "2026-12-08",
+		"title": "Q&A: During Medeltidsveckan? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11011,11035",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11011,11035~2",
+		"previous": "yt-9bfIy0kOQk0,10954,10973",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10954,10973~0",
+		"next": "yt-9bfIy0kOQk0,11042,11055",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11042,11055~2",
+		"date": "2026-12-08",
+		"title": "Q&A: During Medeltidsveckan? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11042,11055",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11042,11055~2",
+		"previous": "yt-9bfIy0kOQk0,11011,11035",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11011,11035~2",
+		"next": "yt-9bfIy0kOQk0,11067,11079",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11067,11079~2",
+		"date": "2026-12-08",
+		"title": "Q&A: During Medeltidsveckan? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11067,11079",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11067,11079~2",
+		"previous": "yt-9bfIy0kOQk0,11042,11055",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11042,11055~2",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: During Medeltidsveckan? (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10341,10350",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10341,10350~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,10367,10385",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10367,10385~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Has the team discussed a volume adjustment for the Build Gun noise? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10367,10385",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10367,10385~0",
+		"previous": "yt-9bfIy0kOQk0,10341,10350",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10341,10350~0",
+		"next": "yt-9bfIy0kOQk0,10410,10437",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10410,10437~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Has the team discussed a volume adjustment for the Build Gun noise? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10410,10437",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10410,10437~0",
+		"previous": "yt-9bfIy0kOQk0,10367,10385",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10367,10385~0",
+		"next": "yt-9bfIy0kOQk0,10452,10480",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10452,10480~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Has the team discussed a volume adjustment for the Build Gun noise? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10452,10480",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10452,10480~0",
+		"previous": "yt-9bfIy0kOQk0,10410,10437",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10410,10437~0",
+		"next": "yt-9bfIy0kOQk0,10498,10568",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10498,10568~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Has the team discussed a volume adjustment for the Build Gun noise? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10498,10568",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10498,10568~0",
+		"previous": "yt-9bfIy0kOQk0,10452,10480",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10452,10480~0",
+		"next": "yt-9bfIy0kOQk0,10609,10615",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10609,10615~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Has the team discussed a volume adjustment for the Build Gun noise? (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10609,10615",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10609,10615~0",
+		"previous": "yt-9bfIy0kOQk0,10498,10568",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10498,10568~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Has the team discussed a volume adjustment for the Build Gun noise? (Part 6)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5037,5069",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5037,5069~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,5191,5211",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5191,5211~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Have you seen the YouTuber speedrun group event? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5191,5211",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5191,5211~0",
+		"previous": "yt-9bfIy0kOQk0,5037,5069",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5037,5069~0",
+		"next": "yt-9bfIy0kOQk0,5503,5518",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5503,5518~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Have you seen the YouTuber speedrun group event? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5503,5518",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5503,5518~0",
+		"previous": "yt-9bfIy0kOQk0,5191,5211",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5191,5211~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Have you seen the YouTuber speedrun group event? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5687,5695",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5687,5695~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,5793,5826",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5793,5826~0",
+		"date": "2026-12-08",
+		"title": "Q&A: How is the collab with No Man's Sky going? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5793,5826",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5793,5826~0",
+		"previous": "yt-9bfIy0kOQk0,5687,5695",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5687,5695~0",
+		"next": "yt-9bfIy0kOQk0,5852,5856",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5852,5856~0",
+		"date": "2026-12-08",
+		"title": "Q&A: How is the collab with No Man's Sky going? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5852,5856",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5852,5856~0",
+		"previous": "yt-9bfIy0kOQk0,5793,5826",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5793,5826~0",
+		"next": "yt-9bfIy0kOQk0,5909,5918",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5909,5918~0",
+		"date": "2026-12-08",
+		"title": "Q&A: How is the collab with No Man's Sky going? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5909,5918",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5909,5918~0",
+		"previous": "yt-9bfIy0kOQk0,5852,5856",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5852,5856~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: How is the collab with No Man's Sky going? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1461,1513",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1461,1513~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,1577,1591",
+		"next_disambiguated": "yt-9bfIy0kOQk0,1577,1591~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Is donating disabled here? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1577,1591",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1577,1591~0",
+		"previous": "yt-9bfIy0kOQk0,1461,1513",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1461,1513~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Is donating disabled here? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8738,8764",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8738,8764~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,8782,8825",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8782,8825~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Is Jason taking holiday vacation? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8782,8825",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8782,8825~0",
+		"previous": "yt-9bfIy0kOQk0,8738,8764",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8738,8764~0",
+		"next": "yt-9bfIy0kOQk0,8840,8880",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8840,8880~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Is Jason taking holiday vacation? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8840,8880",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8840,8880~0",
+		"previous": "yt-9bfIy0kOQk0,8782,8825",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8782,8825~0",
+		"next": "yt-9bfIy0kOQk0,8884,8938",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8884,8938~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Is Jason taking holiday vacation? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8884,8938",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8884,8938~0",
+		"previous": "yt-9bfIy0kOQk0,8840,8880",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8840,8880~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Is Jason taking holiday vacation? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,7444,7453",
+		"id_disambiguated": "yt-9bfIy0kOQk0,7444,7453~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,7538,7551",
+		"next_disambiguated": "yt-9bfIy0kOQk0,7538,7551~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Is Jason the grinch? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,7538,7551",
+		"id_disambiguated": "yt-9bfIy0kOQk0,7538,7551~0",
+		"previous": "yt-9bfIy0kOQk0,7444,7453",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,7444,7453~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Is Jason the grinch? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5107,5117",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5107,5117~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,5142,5171",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5142,5171~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Is Lightyear Frontier good for coop? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5142,5171",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5142,5171~0",
+		"previous": "yt-9bfIy0kOQk0,5107,5117",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5107,5117~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Is Lightyear Frontier good for coop? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8566,8576",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8566,8576~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,8648,8708",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8648,8708~1",
+		"date": "2026-12-08",
+		"title": "Q&A: Isn't each tree manually planted by Hannah? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8648,8708",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8648,8708~1",
+		"previous": "yt-9bfIy0kOQk0,8566,8576",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,8566,8576~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Isn't each tree manually planted by Hannah? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6929,6939",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6929,6939~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,7127,7167",
+		"next_disambiguated": "yt-9bfIy0kOQk0,7127,7167~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What's for dinner? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,7127,7167",
+		"id_disambiguated": "yt-9bfIy0kOQk0,7127,7167~0",
+		"previous": "yt-9bfIy0kOQk0,6929,6939",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6929,6939~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: What's for dinner? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3125,3158",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3125,3158~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,3186,3251",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3186,3251~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What's your stance on gen-AI? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3186,3251",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3186,3251~0",
+		"previous": "yt-9bfIy0kOQk0,3125,3158",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3125,3158~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: What's your stance on gen-AI? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3622,3701",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3622,3701~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,3740,3755",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3740,3755~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What's your wishlist for Features for Satisfactory? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3740,3755",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3740,3755~0",
+		"previous": "yt-9bfIy0kOQk0,3622,3701",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3622,3701~0",
+		"next": "yt-9bfIy0kOQk0,3819,3844",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3819,3844~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What's your wishlist for Features for Satisfactory? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3819,3844",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3819,3844~0",
+		"previous": "yt-9bfIy0kOQk0,3740,3755",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3740,3755~0",
+		"next": "yt-9bfIy0kOQk0,3913,3927",
+		"next_disambiguated": "yt-9bfIy0kOQk0,3913,3927~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What's your wishlist for Features for Satisfactory? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,3913,3927",
+		"id_disambiguated": "yt-9bfIy0kOQk0,3913,3927~0",
+		"previous": "yt-9bfIy0kOQk0,3819,3844",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3819,3844~0",
+		"next": "yt-9bfIy0kOQk0,4290,4340",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4290,4340~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What's your wishlist for Features for Satisfactory? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4290,4340",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4290,4340~0",
+		"previous": "yt-9bfIy0kOQk0,3913,3927",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,3913,3927~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: What's your wishlist for Features for Satisfactory? (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10124,10258",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10124,10258~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,10276,10342",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10276,10342~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What about the regional pricing update? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10276,10342",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10276,10342~0",
+		"previous": "yt-9bfIy0kOQk0,10124,10258",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10124,10258~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: What about the regional pricing update? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1340,1366",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1340,1366~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,1444,1462",
+		"next_disambiguated": "yt-9bfIy0kOQk0,1444,1462~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What do you do for a living? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1444,1462",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1444,1462~0",
+		"previous": "yt-9bfIy0kOQk0,1340,1366",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1340,1366~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: What do you do for a living? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1263,1288",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1263,1288~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,1532,1561",
+		"next_disambiguated": "yt-9bfIy0kOQk0,1532,1561~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What happened to Mikael? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1532,1561",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1532,1561~0",
+		"previous": "yt-9bfIy0kOQk0,1263,1288",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1263,1288~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: What happened to Mikael? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4367,4391",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4367,4391~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,4462,4483",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4462,4483~0",
+		"date": "2026-12-08",
+		"title": "Q&A: What if CSS just gave us all more ram to counteract the performance drop? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4462,4483",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4462,4483~0",
+		"previous": "yt-9bfIy0kOQk0,4367,4391",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4367,4391~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: What if CSS just gave us all more ram to counteract the performance drop? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9539,9553",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9539,9553~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,9554,9576",
+		"next_disambiguated": "yt-9bfIy0kOQk0,9554,9576~0",
+		"date": "2026-12-08",
+		"title": "Q&A: When do CSS return from vacation? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9554,9576",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9554,9576~0",
+		"previous": "yt-9bfIy0kOQk0,9539,9553",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9539,9553~0",
+		"next": "yt-9bfIy0kOQk0,9580,9594",
+		"next_disambiguated": "yt-9bfIy0kOQk0,9580,9594~0",
+		"date": "2026-12-08",
+		"title": "Q&A: When do CSS return from vacation? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9580,9594",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9580,9594~0",
+		"previous": "yt-9bfIy0kOQk0,9554,9576",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9554,9576~0",
+		"next": "yt-9bfIy0kOQk0,9593,9624",
+		"next_disambiguated": "yt-9bfIy0kOQk0,9593,9624~0",
+		"date": "2026-12-08",
+		"title": "Q&A: When do CSS return from vacation? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9593,9624",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9593,9624~0",
+		"previous": "yt-9bfIy0kOQk0,9580,9594",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9580,9594~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: When do CSS return from vacation? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11152,11238",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11152,11238~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11256,11424",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11256,11424~0",
+		"date": "2026-12-08",
+		"title": "Q&A: When will the rendering issue with the Signs finally be fixed? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11256,11424",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11256,11424~0",
+		"previous": "yt-9bfIy0kOQk0,11152,11238",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11152,11238~0",
+		"next": "yt-9bfIy0kOQk0,11689,11700",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11689,11700~0",
+		"date": "2026-12-08",
+		"title": "Q&A: When will the rendering issue with the Signs finally be fixed? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11689,11700",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11689,11700~0",
+		"previous": "yt-9bfIy0kOQk0,11256,11424",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11256,11424~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: When will the rendering issue with the Signs finally be fixed? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6437,6454",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6437,6454~1",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,6479,6500",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6479,6500~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will Beans be Underground? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6479,6500",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6479,6500~0",
+		"previous": "yt-9bfIy0kOQk0,6437,6454",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6437,6454~1",
+		"next": "yt-9bfIy0kOQk0,6530,6556",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6530,6556~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will Beans be Underground? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6530,6556",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6530,6556~0",
+		"previous": "yt-9bfIy0kOQk0,6479,6500",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6479,6500~0",
+		"next": "yt-9bfIy0kOQk0,6584,6660",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6584,6660~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will Beans be Underground? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6584,6660",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6584,6660~0",
+		"previous": "yt-9bfIy0kOQk0,6530,6556",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6530,6556~0",
+		"next": "yt-9bfIy0kOQk0,6670,6681",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6670,6681~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will Beans be Underground? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6670,6681",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6670,6681~0",
+		"previous": "yt-9bfIy0kOQk0,6584,6660",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6584,6660~0",
+		"next": "yt-9bfIy0kOQk0,6698,6706",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6698,6706~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will Beans be Underground? (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6698,6706",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6698,6706~0",
+		"previous": "yt-9bfIy0kOQk0,6670,6681",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6670,6681~0",
+		"next": "yt-9bfIy0kOQk0,6810,6826",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6810,6826~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will Beans be Underground? (Part 6)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6810,6826",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6810,6826~0",
+		"previous": "yt-9bfIy0kOQk0,6698,6706",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6698,6706~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Will Beans be Underground? (Part 7)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10844,10869",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10844,10869~1",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,10876,10904",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10876,10904~1",
+		"date": "2026-12-08",
+		"title": "Q&A: Will there be a Game Mode to include all Alternate Recipes from the start? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10876,10904",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10876,10904~1",
+		"previous": "yt-9bfIy0kOQk0,10844,10869",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10844,10869~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Will there be a Game Mode to include all Alternate Recipes from the start? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9820,9853",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9820,9853~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,10662,10673",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10662,10673~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will there be more Game Modes in future? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10662,10673",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10662,10673~0",
+		"previous": "yt-9bfIy0kOQk0,9820,9853",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9820,9853~0",
+		"next": "yt-9bfIy0kOQk0,10727,10736",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10727,10736~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will there be more Game Modes in future? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10727,10736",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10727,10736~0",
+		"previous": "yt-9bfIy0kOQk0,10662,10673",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10662,10673~0",
+		"next": "yt-9bfIy0kOQk0,10844,10869",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10844,10869~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will there be more Game Modes in future? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10844,10869",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10844,10869~0",
+		"previous": "yt-9bfIy0kOQk0,10727,10736",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10727,10736~0",
+		"next": "yt-9bfIy0kOQk0,10876,10904",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10876,10904~0",
+		"date": "2026-12-08",
+		"title": "Q&A: Will there be more Game Modes in future? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10876,10904",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10876,10904~0",
+		"previous": "yt-9bfIy0kOQk0,10844,10869",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10844,10869~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Will there be more Game Modes in future? (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10911,10935",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10911,10935~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11011,11035",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11011,11035~1",
+		"date": "2026-12-08",
+		"title": "Q&A: Will you be going cave diving or to a cat cafe for the Core Values Patch Notes video? (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11011,11035",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11011,11035~1",
+		"previous": "yt-9bfIy0kOQk0,10911,10935",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10911,10935~0",
+		"next": "yt-9bfIy0kOQk0,11042,11055",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11042,11055~1",
+		"date": "2026-12-08",
+		"title": "Q&A: Will you be going cave diving or to a cat cafe for the Core Values Patch Notes video? (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11042,11055",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11042,11055~1",
+		"previous": "yt-9bfIy0kOQk0,11011,11035",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11011,11035~1",
+		"next": "yt-9bfIy0kOQk0,11067,11079",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11067,11079~1",
+		"date": "2026-12-08",
+		"title": "Q&A: Will you be going cave diving or to a cat cafe for the Core Values Patch Notes video? (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11067,11079",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11067,11079~1",
+		"previous": "yt-9bfIy0kOQk0,11042,11055",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11042,11055~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Q&A: Will you be going cave diving or to a cat cafe for the Core Values Patch Notes video? (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11531,11557",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11531,11557~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11572,11608",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11572,11608~1",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Rocket League (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11572,11608",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11572,11608~1",
+		"previous": "yt-9bfIy0kOQk0,11531,11557",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11531,11557~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Rocket League (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6915,6927",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6915,6927~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,6952,6961",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6952,6961~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Slide jumping is really fun (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6952,6961",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6952,6961~0",
+		"previous": "yt-9bfIy0kOQk0,6915,6927",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6915,6927~0",
+		"next": "yt-9bfIy0kOQk0,7012,7095",
+		"next_disambiguated": "yt-9bfIy0kOQk0,7012,7095~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Slide jumping is really fun (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,7012,7095",
+		"id_disambiguated": "yt-9bfIy0kOQk0,7012,7095~0",
+		"previous": "yt-9bfIy0kOQk0,6952,6961",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6952,6961~0",
+		"next": "yt-9bfIy0kOQk0,7190,7208",
+		"next_disambiguated": "yt-9bfIy0kOQk0,7190,7208~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Slide jumping is really fun (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,7190,7208",
+		"id_disambiguated": "yt-9bfIy0kOQk0,7190,7208~0",
+		"previous": "yt-9bfIy0kOQk0,7012,7095",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,7012,7095~0",
+		"next": "yt-9bfIy0kOQk0,7220,7238",
+		"next_disambiguated": "yt-9bfIy0kOQk0,7220,7238~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Slide jumping is really fun (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,7220,7238",
+		"id_disambiguated": "yt-9bfIy0kOQk0,7220,7238~0",
+		"previous": "yt-9bfIy0kOQk0,7190,7208",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,7190,7208~0",
+		"next": "yt-9bfIy0kOQk0,8951,8960",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8951,8960~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Slide jumping is really fun (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8951,8960",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8951,8960~0",
+		"previous": "yt-9bfIy0kOQk0,7220,7238",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,7220,7238~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Slide jumping is really fun (Part 6)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9072,9151",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9072,9151~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11239,11257",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11239,11257~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Still haven't shipped the poster (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11239,11257",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11239,11257~0",
+		"previous": "yt-9bfIy0kOQk0,9072,9151",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9072,9151~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Still haven't shipped the poster (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2100,2133",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2100,2133~1",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,2260,2274",
+		"next_disambiguated": "yt-9bfIy0kOQk0,2260,2274~0",
+		"date": "2026-12-08",
+		"title": "Tears of the Kingdom (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,2260,2274",
+		"id_disambiguated": "yt-9bfIy0kOQk0,2260,2274~0",
+		"previous": "yt-9bfIy0kOQk0,2100,2133",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,2100,2133~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Tears of the Kingdom (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,9931,9991",
+		"id_disambiguated": "yt-9bfIy0kOQk0,9931,9991~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,10781,10796",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10781,10796~1",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Vaseline tin (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10781,10796",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10781,10796~1",
+		"previous": "yt-9bfIy0kOQk0,9931,9991",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,9931,9991~0",
+		"next": "yt-9bfIy0kOQk0,10815,10841",
+		"next_disambiguated": "yt-9bfIy0kOQk0,10815,10841~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Vaseline tin (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,10815,10841",
+		"id_disambiguated": "yt-9bfIy0kOQk0,10815,10841~0",
+		"previous": "yt-9bfIy0kOQk0,10781,10796",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,10781,10796~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Vaseline tin (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4621,4669",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4621,4669~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,4675,4814",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4675,4814~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4675,4814",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4675,4814~0",
+		"previous": "yt-9bfIy0kOQk0,4621,4669",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4621,4669~0",
+		"next": "yt-9bfIy0kOQk0,4828,4967",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4828,4967~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4828,4967",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4828,4967~0",
+		"previous": "yt-9bfIy0kOQk0,4675,4814",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4675,4814~0",
+		"next": "yt-9bfIy0kOQk0,4997,5003",
+		"next_disambiguated": "yt-9bfIy0kOQk0,4997,5003~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,4997,5003",
+		"id_disambiguated": "yt-9bfIy0kOQk0,4997,5003~0",
+		"previous": "yt-9bfIy0kOQk0,4828,4967",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4828,4967~0",
+		"next": "yt-9bfIy0kOQk0,5089,5094",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5089,5094~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5089,5094",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5089,5094~0",
+		"previous": "yt-9bfIy0kOQk0,4997,5003",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,4997,5003~0",
+		"next": "yt-9bfIy0kOQk0,5170,5180",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5170,5180~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 5)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5170,5180",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5170,5180~0",
+		"previous": "yt-9bfIy0kOQk0,5089,5094",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5089,5094~0",
+		"next": "yt-9bfIy0kOQk0,5216,5228",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5216,5228~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 6)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5216,5228",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5216,5228~0",
+		"previous": "yt-9bfIy0kOQk0,5170,5180",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5170,5180~0",
+		"next": "yt-9bfIy0kOQk0,5267,5293",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5267,5293~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 7)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5267,5293",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5267,5293~0",
+		"previous": "yt-9bfIy0kOQk0,5216,5228",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5216,5228~0",
+		"next": "yt-9bfIy0kOQk0,5321,5329",
+		"next_disambiguated": "yt-9bfIy0kOQk0,5321,5329~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 8)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,5321,5329",
+		"id_disambiguated": "yt-9bfIy0kOQk0,5321,5329~0",
+		"previous": "yt-9bfIy0kOQk0,5267,5293",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,5267,5293~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Watching crazy stuff (Part 9)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11011,11035",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11011,11035~3",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,11042,11055",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11042,11055~3",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Week numbers are confusing (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11042,11055",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11042,11055~3",
+		"previous": "yt-9bfIy0kOQk0,11011,11035",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11011,11035~3",
+		"next": "yt-9bfIy0kOQk0,11067,11079",
+		"next_disambiguated": "yt-9bfIy0kOQk0,11067,11079~3",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Week numbers are confusing (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,11067,11079",
+		"id_disambiguated": "yt-9bfIy0kOQk0,11067,11079~3",
+		"previous": "yt-9bfIy0kOQk0,11042,11055",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,11042,11055~3",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Week numbers are confusing (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6600,6639",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6600,6639~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,6670,6681",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6670,6681~1",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Wondering whether we could have Lizard Catto knock belts off items... (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6670,6681",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6670,6681~1",
+		"previous": "yt-9bfIy0kOQk0,6600,6639",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6600,6639~0",
+		"next": "yt-9bfIy0kOQk0,6698,6706",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6698,6706~1",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Wondering whether we could have Lizard Catto knock belts off items... (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6698,6706",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6698,6706~1",
+		"previous": "yt-9bfIy0kOQk0,6670,6681",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6670,6681~1",
+		"next": "yt-9bfIy0kOQk0,6810,6826",
+		"next_disambiguated": "yt-9bfIy0kOQk0,6810,6826~1",
+		"date": "2026-12-08",
+		"title": "Jason Talk: Wondering whether we could have Lizard Catto knock belts off items... (Part 3)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,6810,6826",
+		"id_disambiguated": "yt-9bfIy0kOQk0,6810,6826~1",
+		"previous": "yt-9bfIy0kOQk0,6698,6706",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,6698,6706~1",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: Wondering whether we could have Lizard Catto knock belts off items... (Part 4)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1385,1445",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1385,1445~0",
+		"previous": null,
+		"previous_disambiguated": null,
+		"next": "yt-9bfIy0kOQk0,1512,1533",
+		"next_disambiguated": "yt-9bfIy0kOQk0,1512,1533~0",
+		"date": "2026-12-08",
+		"title": "Jason Talk: 🥸 (Part 1)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,1512,1533",
+		"id_disambiguated": "yt-9bfIy0kOQk0,1512,1533~0",
+		"previous": "yt-9bfIy0kOQk0,1385,1445",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1385,1445~0",
+		"next": "yt-9bfIy0kOQk0,8623,8642",
+		"next_disambiguated": "yt-9bfIy0kOQk0,8623,8642~2",
+		"date": "2026-12-08",
+		"title": "Jason Talk: 🥸 (Part 2)"
+	},
+	{
+		"id": "yt-9bfIy0kOQk0,8623,8642",
+		"id_disambiguated": "yt-9bfIy0kOQk0,8623,8642~2",
+		"previous": "yt-9bfIy0kOQk0,1512,1533",
+		"previous_disambiguated": "yt-9bfIy0kOQk0,1512,1533~0",
+		"next": null,
+		"next_disambiguated": null,
+		"date": "2026-12-08",
+		"title": "Jason Talk: 🥸 (Part 3)"
+	},
+	{
 		"id": "yt-54TvVzuq8a8,5669,5729",
 		"id_disambiguated": "yt-54TvVzuq8a8,5669,5729~0",
 		"previous": null,
